@@ -1,7 +1,7 @@
 <!--
 ╔══════════════════════════════════════════════════════════════════════════╗
 ║   ⚡ AMAAN KHAN — GITHUB PROFILE  v6.0 (100% GLOBAL ZERO-UPLOAD EDITION) ║
-║   [ FULL-STACK · CLOUD · GEN-AI · GEOSPATIAL ML · PRECISION ENGINEERING ]║
+║   [ FULL-STACK · CLOUD · GEOSPATIAL ML · PRECISION ENGINEERING ]║
 ╚══════════════════════════════════════════════════════════════════════════╝
 -->
 
