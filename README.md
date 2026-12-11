@@ -10,7 +10,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04070D,45:0B284D,100:00C8FF&height=230&section=header&text=AMAAN%20KHAN&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Cloud%20%E2%80%A2%20Gen-AI%20%E2%80%A2%20DevOps&descAlignY=60&descSize=18&descColor=00F5FF" alt="Amaan Khan Hero Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04070D,45:0B284D,100:00C8FF&height=230&section=header&text=AMAAN%20KHAN&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Cloud%20%E2%80%A2%20DevOps&descAlignY=60&descSize=18&descColor=00F5FF" alt="Amaan Khan Hero Banner"/>
 </div>
 
 <div align="center">
