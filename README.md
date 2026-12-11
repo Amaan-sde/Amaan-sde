@@ -1,360 +1,200 @@
 <!--
 ╔══════════════════════════════════════════════════════════════╗
-║   ⚡ AMAAN KHAN — GITHUB PROFILE  v4.0                      ║
-║   [ TOP 0.1% ENGINEER // CLASSIFIED ]                        ║
+║   ⚡ AMAAN KHAN — GITHUB PROFILE  v5.0                      ║
+║   [ FULL-STACK · CLOUD · GEN-AI · PRECISION ENGINEERING ]   ║
 ╚══════════════════════════════════════════════════════════════╝
 -->
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 01 — BMW M5 RACING HERO                            -->
+<!--  SECTOR 01 — BMW M5 CYBER-TELEMETRY HERO COCKPIT           -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="./hero.svg" width="100%" alt="Amaan Khan - BMW M5 Racing Hero"/>
+  <img src="./hero.svg" width="100%" alt="Amaan Khan - M-Series Cyber Telemetry Hero"/>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 02 — ANIMATED NAME & IDENTITY                      -->
+<!--  SECTOR 02 — ANIMATED CALLSIGN & COMMAND LINKS             -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=48&duration=1600&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&height=110&lines=AMAAN+KHAN;◼+AMAAN+KHAN+◼;⚡+AMAAN+KHAN+⚡" alt="AMAAN KHAN"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A0B8CC&center=true&vCenter=true&width=900&height=48&lines=Software+Engineer+%7C+Building+Digital+Machines;Full-Stack+Architect+%7C+Cloud+%26+DevOps+Engineer;NestJS+%7C+Flutter+%7C+AWS+%7C+Docker+%7C+Kubernetes;NASA+Space+Apps+Challenger+%7C+AWS+Certified" alt="Subtitle"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=00F5FF&center=true&vCenter=true&width=900&height=44&lines=Full-Stack+Software+Engineer+%40+Wotpan;Building+Production+AI+%26+Geospatial+Cloud+Systems;TypeScript+%7C+React+%7C+Next.js+%7C+NestJS+%7C+FastAPI+%7C+Docker+%7C+AWS;AWS+Cloud+Practitioner+%7C+NPTEL+Cloud+Computing+%7C+NASA+Space+Apps" alt="Animated Subtitle"/>
 
 <br/>
 
-<!-- SOCIAL LINKS -->
-<a href="https://linkedin.com/in/amaan-khan">
-  <img src="https://img.shields.io/badge/◈_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A1628"/>
+<a href="https://www.linkedin.com/in/amaan-khan-121b722a6/">
+  <img src="https://img.shields.io/badge/◈_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=06101F"/>
 </a>
 <a href="mailto:amaankhan172595@gmail.com">
-  <img src="https://img.shields.io/badge/◈_GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=180A08"/>
+  <img src="https://img.shields.io/badge/◈_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=18090B"/>
 </a>
-<a href="https://leetcode.com/Amaan_Khan1">
-  <img src="https://img.shields.io/badge/◈_LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=1A1200"/>
+<a href="https://leetcode.com/u/Amaan_Khan1/">
+  <img src="https://img.shields.io/badge/◈_LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=1A1202"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=amaan-khan&label=◈+SCANS&color=00f5ff&style=for-the-badge"/>
+<a href="https://github.com/Amaan-sde">
+  <img src="https://img.shields.io/badge/◈_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=050A12"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Amaan-sde&label=◈+SCANS&color=00f5ff&style=for-the-badge"/>
 
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 03 — MISSION CONTROL HUD                           -->
+<!--  SECTOR 03 — OPERATOR BRIEFING & MISSION RADAR             -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <br/>
 
 <div align="center">
-  <img src="./hud.svg" width="100%" alt="Mission Control HUD"/>
+  <img src="./hud.svg" width="100%" alt="Operator Briefing and Production Clusters HUD"/>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 04 — ENGINEER BRIEFING                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<table align="center" width="98%">
-<tr>
-<td width="56%" valign="top">
-
-```
-╔═══════════════════════════════════════════╗
-║    ◈ ENGINEER PROFILE  //  AMAAN KHAN     ║
-╠═══════════════════════════════════════════╣
-║                                           ║
-║  CALLSIGN    : AMAAN-01                   ║
-║  CLEARANCE   : AWS CLOUD PRACTITIONER     ║
-║  UNIT        : WOTPAN ENGINEERING CORPS   ║
-║  LOCATION    : KASHIPUR, UTTARAKHAND, IN  ║
-║  SPECIALITY  : FULL-STACK + CLOUD/DEVOPS  ║
-║  DSA KILLS   : 1000+ PROBLEMS SOLVED      ║
-║  ACCOLADE    : NASA SPACE APPS CHALLENGER ║
-║  STATUS      : ■ ACTIVE — BUILDING NOW    ║
-║                                           ║
-╚═══════════════════════════════════════════╝
-```
-
-</td>
-<td width="44%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="92%" style="border-radius:8px;" alt="Engineering Animation"/>
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 05 — ENGINE COMPONENTS (TECH STACK)                -->
+<!--  SECTOR 04 — ACTIVE DEPLOYMENT LOG (EXPERIENCE)            -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <br/>
 
 <div align="center">
 
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
 
-### `◈ ENGINE COMPONENTS`
+### `◈ ACTIVE DEPLOYMENT LOG`
 
-</div>
-
-<table align="center" width="98%">
-<tr>
-<td width="25%" valign="top">
-
-```
-┌──────────────────┐
-│  FRONTEND ENGINE │
-├──────────────────┤
-│  ◈ React         │
-│  ◈ Flutter       │
-│  ◈ TypeScript    │
-│  ◈ Tailwind CSS  │
-└──────────────────┘
-```
-
-</td>
-<td width="25%" valign="top">
-
-```
-┌──────────────────┐
-│  BACKEND ENGINE  │
-├──────────────────┤
-│  ◈ NestJS        │
-│  ◈ Node.js       │
-│  ◈ Express.js    │
-│  ◈ REST APIs     │
-└──────────────────┘
-```
-
-</td>
-<td width="25%" valign="top">
-
-```
-┌──────────────────┐
-│  INFRASTRUCTURE  │
-├──────────────────┤
-│  ◈ AWS           │
-│  ◈ Docker        │
-│  ◈ Kubernetes    │
-│  ◈ Nginx / PM2   │
-└──────────────────┘
-```
-
-</td>
-<td width="25%" valign="top">
-
-```
-┌──────────────────┐
-│  DATABASE CORE   │
-├──────────────────┤
-│  ◈ MongoDB       │
-│  ◈ MySQL         │
-│  ◈ Redis         │
-│  ◈ Cloudinary    │
-└──────────────────┘
-```
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**Languages:**&nbsp;
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="./experience.svg" width="100%" alt="Software Engineer at Wotpan"/>
 
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 06 — DEPLOYMENT LOG (EXPERIENCE)                   -->
+<!--  SECTOR 05 — PRODUCTION SYSTEMS SHOWCASE                   -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <br/>
 
 <div align="center">
 
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
 
-### `◈ DEPLOYMENT LOG`
+### `◈ PRODUCTION SYSTEMS`
 
-</div>
+<a href="https://code2cloud.online/">
+  <img src="./card-code2cloud.svg" width="100%" alt="Code2Cloud - AI Website Synthesis & Cloud Platform"/>
+</a>
 
-<br/>
-
-<table align="center" width="98%">
-<tr>
-<td>
-
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║  🚀 SOFTWARE ENGINEER @ WOTPAN                                       ║
-║  ─────────────────────────────────────────────────────────────────  ║
-║  PERIOD   : NOV 2025 – PRESENT  //  KASHIPUR, UTTARAKHAND, INDIA     ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                                                                      ║
-║  [1] CROSS-PLATFORM MOBILE (FLUTTER)                                 ║
-║      └─ Architected reusable UI components for Android & iOS.        ║
-║                                                                      ║
-║  [2] MODULAR BACKEND SYSTEMS (NESTJS)                                ║
-║      └─ REST APIs with JWT auth, custom guards & DTO validation.     ║
-║                                                                      ║
-║  [3] DEVOPS & INFRASTRUCTURE (DOCKER + NGINX + PM2)                  ║
-║      └─ Containerized deployments, reverse proxy, SSL, zero-downtime.║
-║                                                                      ║
-║  [4] CI/CD PIPELINE AUTOMATION                                       ║
-║      └─ End-to-end automated build & deploy workflows.               ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 07 — PROJECT SYSTEMS                               -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
-
-### `◈ PROJECT SYSTEMS`
-
-</div>
-
-<br/>
-
-<table align="center" width="98%">
-<tr>
-<td width="50%" valign="top">
-
-```
-╔══════════════════════════════════════╗
-║  🤖  AI CONVERSATIONAL ASSISTANT     ║
-╠══════════════════════════════════════╣
-║  STATUS   : ■ ACTIVE                 ║
-║  FRONTEND : React + Axios            ║
-║  BACKEND  : Express.js + REST APIs   ║
-║  DATABASE : MongoDB                  ║
-║  SECURITY : JWT + HttpOnly Cookies   ║
-║  MEDIA    : Cloudinary CDN           ║
-╚══════════════════════════════════════╝
-```
-
-</td>
-<td width="50%" valign="top">
-
-```
-╔══════════════════════════════════════╗
-║  🚀  LAUNCHPAD SAAS ENGINE           ║
-╠══════════════════════════════════════╣
-║  STATUS   : ■ LIVE                   ║
-║  FRONTEND : React + Tailwind CSS     ║
-║  DEPLOY   : Vercel Edge Network      ║
-║  PERF     : 95+ Lighthouse Score     ║
-║  REACH    : Global CDN Delivery      ║
-║  PATTERN  : Mobile-First Design      ║
-╚══════════════════════════════════════╝
-```
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 08 — SYSTEM ARCHITECTURE (ANIMATED DATA FLOW)      -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
-
-### `◈ SYSTEM ARCHITECTURE`
-
-<br/>
-
-<img src="./arch.svg" width="75%" alt="System Architecture - Animated Data Flow"/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 09 — GITHUB ANALYTICS                              -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
-
-### `◈ MISSION CONTROL — GITHUB ANALYTICS`
-
-<br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=amaan-khan&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=050A10&title_color=00F5FF&icon_color=1565FF&text_color=C0C0C0" alt="GitHub Stats"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amaan-khan&layout=compact&theme=radical&hide_border=true&langs_count=8&bg_color=050A10&title_color=00F5FF&text_color=C0C0C0" alt="Top Languages"/>
+<a href="https://code2cloud.online/"><img src="https://img.shields.io/badge/⚡_LIVE_APP-code2cloud.online-00F5FF?style=for-the-badge&labelColor=051324"/></a>
+<a href="https://github.com/Amaan-sde/Website_Builder"><img src="https://img.shields.io/badge/◈_SOURCE-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=08101C"/></a>
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=amaan-khan&theme=react-dark&bg_color=050A10&color=00F5FF&line=1565FF&point=FF1744&hide_border=true" alt="Activity Graph"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/amaan-khan/amaan-khan/output/github-contribution-grid-snake.svg" width="98%" alt="Contribution Snake"/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 10 — DSA COMBAT RECORD                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=3&width=100%)
-
-### `◈ DSA COMBAT RECORD`
-
-<br/>
-
-<a href="https://leetcode.com/Amaan_Khan1">
-  <img src="https://img.shields.io/badge/LeetCode-1000%2B_Problems_Conquered-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://vibeassist.code2cloud.online/">
+  <img src="./card-vibeassist.svg" width="100%" alt="VibeAssist - Voice-Enabled Customizable AI Assistant"/>
 </a>
-<img src="https://img.shields.io/badge/CodeChef-Active_Gladiator-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-<img src="https://img.shields.io/badge/HackerRank-5_Stars_Gold-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+
+<a href="https://vibeassist.code2cloud.online/"><img src="https://img.shields.io/badge/⚡_LIVE_APP-vibeassist.code2cloud.online-00FF9C?style=for-the-badge&labelColor=06211A"/></a>
+<a href="https://github.com/Amaan-sde/Virtual-Assistant"><img src="https://img.shields.io/badge/◈_SOURCE-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=08101C"/></a>
+
+<br/><br/>
+
+<a href="https://fireintel.code2cloud.online/">
+  <img src="./card-fireintel.svg" width="100%" alt="FireIntel - Satellite Wildfire Intelligence & 3D Terrain Platform"/>
+</a>
+
+<a href="https://fireintel.code2cloud.online/"><img src="https://img.shields.io/badge/⚡_LIVE_APP-fireintel.code2cloud.online-FF4B5C?style=for-the-badge&labelColor=240910"/></a>
+<a href="https://github.com/Amaan-sde/FireIntel"><img src="https://img.shields.io/badge/◈_SOURCE-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=08101C"/></a>
 
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 11 — QUOTE                                         -->
+<!--  SECTOR 06 — ANIMATED SYSTEM ARCHITECTURE                  -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
+
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
+
+### `◈ SYSTEM ARCHITECTURE — LIVE PACKET FLOW`
+
+<img src="./arch.svg" width="100%" alt="Production Cloud Architecture - Animated Data Flow"/>
+
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--  SECTOR 12 — CLOSING FOOTER                                -->
+<!--  SECTOR 07 — ENGINE COMPONENTS (TECH ARSENAL)              -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <br/>
 
 <div align="center">
 
-![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,19,24,30&height=100&section=footer&text=AMAAN%20KHAN&fontSize=24&fontAlignY=65&fontColor=00F5FF&desc=Code%20is%20not%20just%20logic.%20It%20is%20precision%20engineering.&descAlignY=85&descSize=12&descColor=808090)
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
+
+### `◈ ENGINE COMPONENTS`
+
+<img src="https://skillicons.dev/icons?i=ts,js,java,py,cpp,c,react,nextjs,vite,tailwind,flutter,threejs&perline=12" alt="Languages & Frontend"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,mongodb,postgres,mysql,redis,docker,kubernetes,nginx,aws,git,github,postman,firebase&perline=16" alt="Backend, Databases & Cloud"/>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  SECTOR 08 — TELEMETRY & COMPETITIVE CODING                -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
+
+### `◈ TELEMETRY & DSA COMBAT RECORD`
+
+<br/>
+
+<a href="https://github.com/Amaan-sde">
+  <img height="175" src="https://streak-stats.demolab.com?user=Amaan-sde&theme=tokyonight&hide_border=true&background=050A14&ring=00F5FF&fire=FF1744&currStreakLabel=00F5FF" alt="GitHub Streak"/>
+</a>
+<a href="https://leetcode.com/u/Amaan_Khan1/">
+  <img height="175" src="https://leetcard.jacoblin.cool/Amaan_Khan1?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
+</a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Amaan-sde/Amaan-sde/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  SECTOR 09 — CERTIFICATIONS & QUOTE                        -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+![](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,19,24,30&height=2&width=100%)
+
+### `◈ CLEARANCES & CERTIFICATIONS`
+
+<img src="https://img.shields.io/badge/AWS_Cloud_Quest-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=091221"/>
+<img src="https://img.shields.io/badge/NPTEL-Cloud_Computing-00F5FF?style=for-the-badge&logo=icloud&logoColor=white&labelColor=091221"/>
+<img src="https://img.shields.io/badge/NASA_Space_Apps-Global_Hackathon_Challenger-FF4B5C?style=for-the-badge&logo=nasa&logoColor=white&labelColor=091221"/>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  SECTOR 10 — CLOSING FOOTER                                -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,19,24,30&height=110&section=footer&text=AMAAN%20KHAN&fontSize=26&fontAlignY=64&fontColor=00F5FF&desc=Code%20is%20not%20just%20logic.%20It%20is%20precision%20engineering.&descAlignY=84&descSize=13&descColor=A0B8CC)
 
 </div>
