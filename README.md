@@ -221,7 +221,11 @@ flowchart LR
 
 <img src="https://skillicons.dev/icons?i=ts,js,java,py,cpp,c,react,nextjs,vite,tailwind,flutter,threejs&perline=12" alt="Languages and Frontend"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,mongodb,postgres,mysql,redis,docker,kubernetes,nginx,aws,git,github,postman,firebase&perline=16" alt="Backend, Databases and Cloud"/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,mongodb,postgres,mysql,redis,docker,kubernetes,nginx,aws,cloudflare,supabase,git,github,postman,firebase&perline=18" alt="Backend, Databases and Cloud"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Amaan-sde&theme=onedark&no-frame=true&no-bg=true&margin-w=12" alt="Amaan Khan GitHub Trophies"/>
 
 </div>
 
